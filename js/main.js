@@ -46,7 +46,7 @@
             const email = document.getElementById('email').value;
             const plano = document.getElementById('plano').value;
             
-            const numeroWhatsapp = "5511999999999"; 
+            const numeroWhatsapp = "5524999279646"; 
             
             if (plano === "Ainda não decidi") {
 
