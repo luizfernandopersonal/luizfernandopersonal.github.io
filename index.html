@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luiz Fernando | Personal Trainer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header id="barra-navegacao">
+        <div class="container nav-container">
+            <div class="logo">LUIZ<span class="texto-azul"> FERNANDO</span></div>
+            <ul class="menu-links animar-fade">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#resultados">Resultados</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-mobile-btn" id="menu-toggle" role="button" tabindex="0" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+                <span class="sr-only">Abrir menu</span>
+            </div>
+
+            <nav class="menu-mobile" id="menu-mobile" aria-hidden="true">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#resultados">Resultados</a></li>
+                    <li><a href="#planos">Planos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="intro">
+        <div class="intro-conteudo">
+            <h1>Luiz Fernando</h1>
+            <h2>PERSONAL <span class="texto-azul">TRAINER</span></h2>
+            <div style="margin-top: 30px;">
+                <a href="#planos" class="btn-padrao animar-entrada">Começar Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="animar-entrada">
+        <div class="container">
+            <h2 class="titulo-secao">Sobre <span class="texto-azul">Mim</span></h2>
+            <div class="sobre-grid">
+                <div class="foto-perfil">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Luiz Fernando Personal" class="imagem-zoom">
+                </div>
+                <div class="texto-sobre">
+                    <h3>Transformando vidas através do movimento</h3>
+                    <br>
+                    <p>Olá, sou Luiz Fernando. Com mais de 10 anos de experiência na área de educação física, meu objetivo não é apenas mudar seu corpo, mas transformar sua mentalidade.</p>
+                    <p>Especializei-me em hipertrofia e emagrecimento saudável, utilizando metodologias baseadas em ciência para garantir que cada gota de suor valha a pena.</p>
+                    <p>Seja você um iniciante ou um atleta avançado, tenho o plano estratégico certo para alcançar seus objetivos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resultados" class="animar-entrada">
+        <div class="container">
+            <h2 class="titulo-secao">Resultados dos <span class="texto-azul">Alunos</span></h2>
+            
+            <div class="carrossel-container">
+                <div class="cartao-resultado">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Resultado Aluno 1" class="img-resultado imagem-zoom">
+                    <h3>Rose M.</h3>
+                    <p>"Perdi 15kg em 4 meses com a consultoria online. O Luiz adaptou tudo para minha rotina corrida."</p>
+                </div>
+                <div class="cartao-resultado">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Resultado Aluno 2" class="img-resultado imagem-zoom">
+                    <h3>Christian M</h3>
+                    <p>"Nunca consegui ter constância até conhecer o método do Luiz. Treinos dinâmicos e suporte incrível."</p>
+                </div>
+                <div class="cartao-resultado">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Resultado Aluno 3" class="img-resultado imagem-zoom">
+                    <h3>Pedro S.</h3>
+                    <p>"Ganho de massa muscular expressivo. O acompanhamento nutricional aliado ao treino fez toda diferença."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos" class="animar-entrada">
+        <div class="container">
+            <h2 class="titulo-secao">Escolha seu <span class="texto-azul">Plano</span></h2>
+            
+            <div class="grid-planos">
+                <div class="cartao-plano">
+                    <h3>Consultoria Online</h3>
+                    <div class="preco">R$ X<small>/mês</small></div>
+                    <ul class="lista-beneficios">
+                        <li><i class="fas fa-check"></i> benefício 1</li>
+                        <li><i class="fas fa-check"></i> beneficio 2</li>
+                        <li><i class="fas fa-check"></i> beneficio 3</li>
+                    </ul>
+                </div>
+                
+                <div class="cartao-plano">
+                    <h3>Personal Trainer</h3>
+                    <div class="preco">R$ X<small>/mês</small></div>
+                    <ul class="lista-beneficios">
+                        <li><i class="fas fa-check"></i> benefício 1</li>
+                        <li><i class="fas fa-check"></i> beneficio 2</li>
+                        <li><i class="fas fa-check"></i> beneficio 3</li>
+                    </ul>
+                </div>
+            </div>
+
+            
+
+            <div class="area-formulario">
+                <h3 style="text-align: center; margin-bottom: 20px;">Comece sua transformação</h3>
+                <form id="form-whatsapp">
+                    <div class="grupo-input">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" class="campo-texto" placeholder="Seu nome" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="idade">Idade</label>
+                        <input type="number" id="idade" class="campo-texto" placeholder="Sua idade" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" class="campo-texto" placeholder="(XX) XXXXX-XXXX" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" class="campo-texto" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="plano">Plano de Interesse</label>
+                        <select id="plano" class="campo-select">
+                            <option value="Consultoria Online">Consultoria Online</option>
+                            <option value="Presencial VIP">Personal Trainer</option>
+                            <option value="Ainda não decidi">Gostaria de saber mais</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-padrao" style="width: 100%;">Falar no WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <h2>Vamos treinar juntos?</h2>
+            <p style="color: #999; margin-top: 10px;">Entre em contato diretamente pelas redes.</p>
+            <div class="icones-sociais">
+                <a href="https://wa.me/+5524999279646" target="_blank" class="botao-social"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/luiz_fernando.personal/" target="_blank" class="botao-social"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal-imagem">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="img01">
+    </div>
+
+    <script>
+        
+    </script>
+</body>
+</html>
