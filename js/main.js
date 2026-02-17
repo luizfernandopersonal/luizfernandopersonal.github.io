@@ -45,18 +45,15 @@
             const telefone = document.getElementById('telefone').value;
             const email = document.getElementById('email').value;
             const plano = document.getElementById('plano').value;
-            
             const numeroWhatsapp = "5524999279646"; 
             
             if (plano === "Ainda não decidi") {
-
                 const texto = `Olá, Luiz! Me chamo *${nome}*.%0ATenho ${idade} anos.%0AEstou interessado em saber mais sobre os planos disponíveis.%0AMeus contatos:%0AEmail: ${email}%0ATelefone: ${telefone}`;
                 const url = `https://wa.me/${numeroWhatsapp}?text=${texto}`;
                 window.open(url, '_blank');
                 return;
 
             } else {
-
                 const texto = `Olá, Luiz! Me chamo *${nome}*.%0ATenho ${idade} anos.%0AEstou interessado no plano: *${plano}*.%0AMeus contatos:%0AEmail: ${email}%0ATelefone: ${telefone}`;
                 const url = `https://wa.me/${numeroWhatsapp}?text=${texto}`;
                 window.open(url, '_blank');
