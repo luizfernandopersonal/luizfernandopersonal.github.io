@@ -36,31 +36,40 @@
 
         // 3. Lógica do Formulário para WhatsApp
         const formulario = document.getElementById('form-whatsapp');
-        
-        formulario.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const nome = document.getElementById('nome').value;
-            const idade = document.getElementById('idade').value;
-            const telefone = document.getElementById('telefone').value;
-            const email = document.getElementById('email').value;
-            const plano = document.getElementById('plano').value;
-            const numeroWhatsapp = "5524999279646"; 
-            
-            if (plano === "Ainda não decidi") {
-                const texto = `Olá, Luiz! Me chamo *${nome}*.%0ATenho ${idade} anos.%0AEstou interessado em saber mais sobre os planos disponíveis.%0AMeus contatos:%0AEmail: ${email}%0ATelefone: ${telefone}`;
-                const url = `https://wa.me/${numeroWhatsapp}?text=${texto}`;
-                window.open(url, '_blank');
-                return;
 
-            } else {
-                const texto = `Olá, Luiz! Me chamo *${nome}*.%0ATenho ${idade} anos.%0AEstou interessado no plano: *${plano}*.%0AMeus contatos:%0AEmail: ${email}%0ATelefone: ${telefone}`;
-                const url = `https://wa.me/${numeroWhatsapp}?text=${texto}`;
-                window.open(url, '_blank');
-                return;
+formulario.addEventListener('submit', function(e) {
+    e.preventDefault();
 
-            }
-        });
+    const nome = document.getElementById('nome').value;
+    const idade = document.getElementById('idade').value;
+    const telefone = document.getElementById('telefone').value;
+    const email = document.getElementById('email').value;
+    const plano = document.getElementById('plano').value;
+
+    const numeroWhatsapp = "5524999279646"; 
+
+    let texto = "";
+
+    if (plano === "Ainda não decidi") {
+        texto = `Olá, Luiz! Me chamo *${nome}*.
+            Tenho ${idade} anos e estou interessado em saber mais sobre os planos disponíveis.
+            Meus contatos:
+            Email: ${email}
+            Telefone: ${telefone}`;
+        } else {
+            texto = `Olá, Luiz! Me chamo *${nome}*.
+            Tenho ${idade} anos.
+            Estou interessado no plano: *${plano}*.
+            Meus contatos:
+            Email: ${email}
+            Telefone: ${telefone}`;
+    }
+
+    const url = `https://wa.me/${numeroWhatsapp}?text=${encodeURIComponent(texto)}`;
+
+    window.open(url, '_blank');
+});
+
 
         // 4. Menu hambúrguer (mobile) - abrir/fechar com acessibilidade
         (function(){
